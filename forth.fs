@@ -1,5 +1,5 @@
 : prime-detector ( n -- bool )
-  dup dup 1 + 2 / DO
+  dup 1 + 2 / 0 DO
     dup .
     i .
     dup i mod .
