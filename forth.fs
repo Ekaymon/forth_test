@@ -1,8 +1,8 @@
-: prime-detector ( n -- bool )
+: prime-detector ( n -- n )
   dup 2 DO
     dup i mod 0 = IF
-      CR . ." IS NOT PRIME"
+      CR dup . ." IS NOT PRIME"
       LEAVE
     ENDIF
   LOOP ;
-  CR . ." IS PRIME"
+  CR dup . ." IS PRIME"
